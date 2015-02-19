@@ -1,4 +1,4 @@
-The Boola Web Team Timeline
+# The Boola Web Team Timeline
 
 Features to add:
 
