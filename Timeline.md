@@ -1,16 +1,16 @@
 # The Boola Web Team Timeline
 
-Features to add:
+**Features to add:**
 
 * Implementation of redesign of menu bar
 * Adding a search form
 
-Work-in-Progress:
+**Work-in-Progress:**
 
 * Build slider system for rotating features - by 2/20
 * Figuring out why popular posts aren't working - tentative
 
-Finished:
+**Finished:**
 
 * Removing the margins on the website and having the pages span entire 100% width of viewport
 * Making article span entire width of page by removing sidebar
